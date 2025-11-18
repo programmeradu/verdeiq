@@ -1,3 +1,4 @@
+```markdown
 <user_request>Build a premium, modern landing page and authentication page for VerdeIQ, the AI-powered sustainability dashboard for SMEs.
 
 Creative Direction:
@@ -53,3 +54,4 @@ Include placeholder copy for all headlines and benefit sections that can easily 
 4. Implement dark/light mode toggle component with smooth transitions and theme persistence
 5. Add custom animated UI components (buttons, cards, input fields) with microinteractions and premium effects to components directory
 </todo_list>
+```

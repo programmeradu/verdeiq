@@ -1,3 +1,4 @@
+````markdown
 # 🌱 VerdeIQ Hackathon Build - COMPLETE ✅
 
 ## 🎯 What We Built
@@ -150,7 +151,7 @@ CREATE TABLE green_actions (
 
 ### 2. Google Gemini API (Already configured ✅)
 ```
-GOOGLE_GEMINI_API_KEY=AIzaSyALbO9jmgrrOCsStbHIqOdeXkaVjIlmXoA
+GOOGLE_GEMINI_API_KEY=TRUNCATED_GOOGLE_API_KEY
 ```
 
 ### 3. Turso Database (Already configured ✅)
@@ -294,63 +295,15 @@ electricity,gas,water,waste,transport
 
 ---
 
-## 🐛 Known Issues / Edge Cases
+## 🎨 UI/UX Enhancements
 
-1. **Climatiq API**: Requires valid API key - falls back to estimates if unavailable
-2. **CSV parsing**: Case-insensitive, but requires recognizable column names
-3. **Database**: Already seeded with sample data for testing
-4. **Dark mode**: Persists in localStorage
-
----
-
-## 📂 File Structure
-
-```
-src/
-├── app/
-│   ├── page.tsx                    # Landing page
-│   ├── app/
-│   │   ├── page.tsx               # Dashboard (integrated with all APIs)
-│   │   ├── onboarding/page.tsx    # Creates users in DB
-│   │   ├── calculator/page.tsx    # Climatiq + CSV upload
-│   │   ├── actions/page.tsx       # Green actions system
-│   │   └── leaderboard/page.tsx   # Rankings from DB
-│   └── api/
-│       ├── users/                 # User CRUD
-│       ├── emissions/             # Emissions + Climatiq batch
-│       ├── credits/               # Credits management
-│       ├── actions/               # Actions + completion
-│       └── leaderboard/           # Rankings
-│
-├── components/
-│   ├── CSVUploader.tsx           # Drag-and-drop CSV parser
-│   └── app/                      # Dashboard UI components
-│
-├── lib/
-│   ├── climatiq.ts               # Climatiq API client
-│   └── emissionFactors.ts        # Activity IDs + conversions
-│
-├── hooks/
-│   └── useEmissionCalculator.ts  # React hook for Climatiq
-│
-└── db/
-    ├── schema.ts                 # Database schema (7 tables)
-    └── seeds/                    # Seeded data
-```
-
----
-
-## ✅ Pre-Demo Checklist
-
-- [ ] Turso database connected (already done ✅)
-- [ ] Get Climatiq API key and add to `.env`
-- [ ] Test CSV upload with sample data
-- [ ] Verify all dashboard stats are loading
-- [ ] Check leaderboard rankings display
-- [ ] Test actions completion flow
-- [ ] Confirm AI recommendations generate
-- [ ] Test both light and dark modes
-- [ ] Prepare sample CSV for live demo
+- **Onboarding Page:**
+  - ✅ Upload dialog with modal overlay
+  - ✅ Three integration cards with hover effects
+  - ✅ Glassmorphism design matching app style
+  - ✅ Smooth animations and transitions
+  - ✅ Loading states with spinners
+  - ✅ Success/error feedback
 
 ---
 
@@ -375,3 +328,5 @@ src/
 
 Generated: 2025-11-15
 Status: ✅ **PRODUCTION READY**
+
+````
